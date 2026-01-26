@@ -20,12 +20,7 @@ def click_cookie():
 def animate_cookie():
     cookie_button.config(width=160, height=160)
     root.after(100, lambda: cookie_button.config(width=150, height=150))
-emojis = ["✨", "⭐", "❤️", "🔥", "👍", "🍪", "😂"]
-def show_emoji():
-    # Choose a random emoji
-    emoji = random.choice(emojis)
- # Create a label with the emoji
-    emoji_label = tk.Label(root, text=emoji, font=("Arial", 20))
+
 
 
 
@@ -41,3 +36,4 @@ count_label = tk.Label(root, text="Cookies: 0", font=("Arial", 16))
 count_label.pack(pady=10)
 
 root.mainloop()
+
