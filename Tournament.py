@@ -23,8 +23,8 @@ def add_teams():
             break
         
         players = []
-        print("Enter 4 players:")
-        for i in range(4):
+        print("Enter 5 players:")
+        for i in range(5):
             players.append(input(f"Player {i+1}: "))
         
         teams[team_name] = {"players": players, "points": 0}
@@ -120,3 +120,4 @@ while True:
         break
     else:
         print("Invalid option")
+
